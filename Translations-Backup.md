@@ -1,1 +1,1 @@
-Both the  Gettext Portable Object (.po) files and the Gettext Portable Object Template (.pot) file with all strings from the Drupal locale database are stored in []()
+Both the  Gettext Portable Object (.po) files and the Gettext Portable Object Template (.pot) file with all strings from the Drupal locale database are stored in [the Project's Google Drive](https://drive.google.com/open?id=0BywXFPvKyUdddnBhd0w2SFcxTzQ)
